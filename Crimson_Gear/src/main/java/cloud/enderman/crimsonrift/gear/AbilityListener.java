@@ -21,6 +21,7 @@ import org.bukkit.potion.PotionEffectType;
 import org.bukkit.util.Vector;
 
 import java.util.Map;
+import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ThreadLocalRandom;
@@ -46,14 +47,13 @@ public class AbilityListener implements Listener {
         if (plugin.isWorldDisabled(attacker.getWorld().getName())) return;
 
         ItemStack weapon = attacker.getInventory().getItemInMainHand();
-        String ability = gear.getAbility(weapon);
-        if (ability == null) return;
+        Set<String> abilities = gear.getAbilities(weapon);
+        if (abilities.isEmpty()) return;
 
-        double roll = ThreadLocalRandom.current().nextDouble();
-
-        if (ability.equals("blood_leech") && plugin.getConfig().getBoolean("abilities.blood_leech.enabled", true)) {
+        if (abilities.contains("blood_leech") && plugin.getConfig().getBoolean("abilities.blood_leech.enabled", true)) {
             double chance = plugin.getConfig().getDouble("abilities.blood_leech.trigger-chance", 0.45);
-            if (roll <= chance && gear.getRemainingCooldownSeconds(attacker.getUniqueId(), "blood_leech") == 0) {
+            if (ThreadLocalRandom.current().nextDouble() <= chance
+                    && gear.getRemainingCooldownSeconds(attacker.getUniqueId(), "blood_leech") == 0) {
                 double heal = plugin.getConfig().getDouble("abilities.blood_leech.heal-amount", 2.0);
                 var maxAttr = attacker.getAttribute(Attribute.MAX_HEALTH);
                 double maxHp = maxAttr != null ? maxAttr.getValue() : 20.0;
@@ -68,9 +68,12 @@ public class AbilityListener implements Listener {
                 String ab = plugin.rawMsg("blood-leech-proc").replace("{hearts}", String.format("%.1f", heal / 2.0));
                 attacker.sendActionBar(ColorUtil.color(ab));
             }
-        } else if (ability.equals("void_strike") && plugin.getConfig().getBoolean("abilities.void_strike.enabled", true)) {
+        }
+
+        if (abilities.contains("void_strike") && plugin.getConfig().getBoolean("abilities.void_strike.enabled", true)) {
             double chance = plugin.getConfig().getDouble("abilities.void_strike.trigger-chance", 0.35);
-            if (roll <= chance && gear.getRemainingCooldownSeconds(attacker.getUniqueId(), "void_strike") == 0) {
+            if (ThreadLocalRandom.current().nextDouble() <= chance
+                    && gear.getRemainingCooldownSeconds(attacker.getUniqueId(), "void_strike") == 0) {
                 double bonus = plugin.getConfig().getDouble("abilities.void_strike.bonus-damage", 4.0);
                 event.setDamage(event.getDamage() + bonus);
 
@@ -108,7 +111,7 @@ public class AbilityListener implements Listener {
         // Check armor slots for rift_ward
         boolean hasWard = false;
         for (ItemStack armor : victim.getInventory().getArmorContents()) {
-            if ("rift_ward".equals(gear.getAbility(armor))) {
+            if (gear.hasAbility(armor, "rift_ward")) {
                 hasWard = true;
                 break;
             }
@@ -142,7 +145,7 @@ public class AbilityListener implements Listener {
         if (plugin.isWorldDisabled(player.getWorld().getName())) return;
 
         ItemStack item = player.getInventory().getItemInMainHand();
-        if (!"ember_dash".equals(gear.getAbility(item))) return;
+        if (!gear.hasAbility(item, "ember_dash")) return;
         if (!plugin.getConfig().getBoolean("abilities.ember_dash.enabled", true)) return;
 
         long rem = gear.getRemainingCooldownSeconds(player.getUniqueId(), "ember_dash");
@@ -188,7 +191,7 @@ public class AbilityListener implements Listener {
             }
         }
 
-        if ("gilded_greed".equals(gear.getAbility(weapon))
+        if (gear.hasAbility(weapon, "gilded_greed")
                 && plugin.getConfig().getBoolean("abilities.gilded_greed.enabled", true)) {
             double chance = plugin.getConfig().getDouble("abilities.gilded_greed.trigger-chance", 0.40);
             if (ThreadLocalRandom.current().nextDouble() <= chance
