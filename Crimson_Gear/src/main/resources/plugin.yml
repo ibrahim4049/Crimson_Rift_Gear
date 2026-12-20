@@ -1,0 +1,21 @@
+name: CrimsonGear
+version: '1.0.0'
+main: cloud.enderman.crimsonrift.gear.CrimsonGear
+api-version: '1.21'
+author: Crimson Rift
+description: Lightweight custom abilities & lore plugin for Lucky Crate and Black Market items.
+
+commands:
+  crimsongear:
+    description: Manage CrimsonGear custom items and abilities.
+    usage: /crimsongear <give|attach|list|reload>
+    aliases: [cgear, cg]
+    permission: crimsongear.admin
+
+permissions:
+  crimsongear.admin:
+    description: Full admin access to CrimsonGear commands.
+    default: op
+  crimsongear.use:
+    description: Allows triggering CrimsonGear item abilities.
+    default: true

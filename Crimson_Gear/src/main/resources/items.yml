@@ -1,0 +1,109 @@
+# ✦ CrimsonGear Presets (Lucky Crate & Black Market Exclusive) ✦
+# Use in CrazyCrates (Lucky.yml) or DeluxeMenus (blackmarket.yml):
+#   - "crimsongear give %player% crimson_fang 1"
+
+items:
+  crimson_fang:
+    material: NETHERITE_SWORD
+    name: "&#FF1E42&l✦ ᴄʀɪᴍꜱᴏɴ ꜰᴀɴɢ ✦"
+    tier: "MYTHIC"
+    ability: "blood_leech"
+    soul-counter: true
+    unbreakable: true
+    enchants:
+      SHARPNESS: 5
+      UNBREAKING: 3
+      FIRE_ASPECT: 2
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&#FF1E42&lMYTHIC &8| &7Lucky Crate Exclusive"
+      - ""
+      - "&#FF1E42✦ Passive: &fBlood Leech"
+      - "&745% chance on hit to restore"
+      - "&#38D399+1.0❤ &7health &8(4s CD)"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  ember_blade:
+    material: DIAMOND_SWORD
+    name: "&#FF6B35&l✧ ᴇᴍʙᴇʀ ꜱᴛʀɪᴅᴇʀ ✧"
+    tier: "EPIC"
+    ability: "ember_dash"
+    soul-counter: true
+    unbreakable: false
+    enchants:
+      SHARPNESS: 4
+      UNBREAKING: 3
+      SWEEPING_EDGE: 3
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&#FF6B35&lEPIC &8| &7Black Market Relic"
+      - ""
+      - "&#FF6B35✦ Active: &fEmber Dash"
+      - "&7Right-click to lunge forward"
+      - "&7in flames &8(5s CD)"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  void_reaper:
+    material: NETHERITE_AXE
+    name: "&#FF1E42&l✦ ᴠᴏɪᴅ ʀᴇᴀᴘᴇʀ ✦"
+    tier: "MYTHIC"
+    ability: "void_strike"
+    soul-counter: true
+    unbreakable: true
+    enchants:
+      SHARPNESS: 5
+      EFFICIENCY: 5
+      UNBREAKING: 3
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&#FF1E42&lMYTHIC &8| &7Black Market Apex"
+      - ""
+      - "&#FF1E42✧ Passive: &fVoid Strike"
+      - "&735% chance on hit to deal"
+      - "&#FFB800+4.0 &7burst damage &8(6s CD)"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  rift_aegis:
+    material: NETHERITE_CHESTPLATE
+    name: "&#38D399&l✦ ʀɪꜰᴛ ᴀᴇɢɪꜱ ✦"
+    tier: "EPIC"
+    ability: "rift_ward"
+    soul-counter: false
+    unbreakable: true
+    enchants:
+      PROTECTION: 4
+      UNBREAKING: 3
+      THORNS: 2
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&#38D399&lEPIC &8| &7Lucky Crate Armor"
+      - ""
+      - "&#38D399✦ Passive: &fRift Ward"
+      - "&730% chance when struck to gain"
+      - "&fAbsorption & Resistance &8(12s CD)"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  gilded_pickaxe:
+    material: NETHERITE_PICKAXE
+    name: "&#FFB800&l✧ ɢɪʟᴅᴇᴅ ɢʀᴇᴇᴅ ✧"
+    tier: "RARE"
+    ability: "gilded_greed"
+    soul-counter: true
+    unbreakable: false
+    enchants:
+      EFFICIENCY: 5
+      FORTUNE: 3
+      UNBREAKING: 3
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&#FFB800&lRARE &8| &7Lucky Crate Tool"
+      - ""
+      - "&#FFB800✦ Passive: &fGilded Greed"
+      - "&740% chance on kill for a"
+      - "&fSpeed & Haste &7surge &8(8s CD)"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
