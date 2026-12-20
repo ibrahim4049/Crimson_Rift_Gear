@@ -21,19 +21,23 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
-          cache: maven
 
-      - name: Build with Maven
-        run: mvn -B clean package
+      - name: Find pom.xml and Build with Maven
+        run: |
+          POM_FILE=$(find . -name pom.xml -maxdepth 3 | head -n 1)
+          echo "Using POM: $POM_FILE"
+          mvn -B -f "$POM_FILE" clean package
+          JAR_PATH=$(find . -path "*/target/CrimsonGear-1.0.0.jar" | head -n 1)
+          echo "JAR_PATH=$JAR_PATH" >> $GITHUB_ENV
 
       - name: Upload CrimsonGear JAR artifact
         uses: actions/upload-artifact@v4
         with:
           name: CrimsonGear-1.0.0
-          path: target/CrimsonGear-1.0.0.jar
+          path: ${{ env.JAR_PATH }}
 
       - name: Create GitHub Release (on version tag)
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: target/CrimsonGear-1.0.0.jar
+          files: ${{ env.JAR_PATH }}
