@@ -1,43 +1,45 @@
-# ✦ CrimsonGear Config (Paper 1.21.11 | Ultra-Lightweight PDC Engine) ✦
+# ✦ CrimsonGear Config v1.1 (Paper 1.21.11 | Balanced for Crimson Rift) ✦
+# Drop-in upgrade — compatible with your live CrimsonGear JAR! Use /cg reload after saving.
 
 settings:
-  # Worlds where custom abilities are disabled (keeps Lobby & BedWars clean!)
+  # Worlds where custom abilities are disabled (keeps Lobbies & BedWars clean!)
   disabled-worlds:
     - "lobby"
+    - "winter_lobby"
     - "bedwars"
 
 abilities:
   blood_leech:
     enabled: true
-    cooldown-seconds: 4
-    heal-amount: 2.0        # 2.0 = 1 full heart
-    trigger-chance: 0.45    # 45% chance per melee hit
+    cooldown-seconds: 5
+    heal-amount: 2.5        # 2.5 = 1.25 hearts (balanced for LifeStealZ & PvP)
+    trigger-chance: 0.40    # 40% chance per melee hit
 
   ember_dash:
     enabled: true
-    cooldown-seconds: 5
-    power: 1.35
-    upward-boost: 0.38
+    cooldown-seconds: 6
+    power: 1.40
+    upward-boost: 0.40
 
   void_strike:
     enabled: true
-    cooldown-seconds: 6
-    bonus-damage: 4.0       # Extra burst damage on trigger
+    cooldown-seconds: 7
+    bonus-damage: 4.5       # Extra burst damage on trigger
     trigger-chance: 0.35
 
   rift_ward:
     enabled: true
-    cooldown-seconds: 12
-    trigger-chance: 0.30
-    absorption-seconds: 4
+    cooldown-seconds: 14
+    trigger-chance: 0.32
+    absorption-seconds: 5
     resistance-seconds: 3
 
   gilded_greed:
     enabled: true
     cooldown-seconds: 8
-    trigger-chance: 0.40
-    speed-seconds: 5
-    haste-seconds: 5
+    trigger-chance: 0.45
+    speed-seconds: 6
+    haste-seconds: 6
 
   soul_counter:
     enabled: true
@@ -46,18 +48,18 @@ abilities:
 
 messages:
   prefix: "&#FF1E42&l✦ ᴄʀɪᴍꜱᴏɴ ɢᴇᴀʀ &8» &r"
-  cooldown: "&#FF6B35{ability} &7is recharging: &#FFB800{time}s"
-  no-permission: "&#FF1E42You do not have permission to do that."
-  disabled-world: "&#FF1E42Custom gear abilities are disabled in this world."
-  reloaded: "&#38D399CrimsonGear config & items reloaded!"
-  given: "&#38D399Gave &#FFB800{amount}x {item} &#38D399to &#FFFFFF{player}&7."
-  attached: "&#38D399Attached ability &#FFB800{ability} &#38D399to your held item."
-  player-not-found: "&#FF1E42Player not found or offline."
-  item-not-found: "&#FF1E42Preset item not found. Use &#FFB800/cg list&7."
-  ability-not-found: "&#FF1E42Unknown ability. Use &#FFB800/cg list&7."
-  hold-item: "&#FF1E42Hold an item in your main hand first."
-  blood-leech-proc: "&#FF1E42✦ Blood Leech &8» &#38D399+{hearts}❤"
-  ember-dash-proc: "&#FF6B35✦ Ember Dash!"
-  void-strike-proc: "&#FF1E42✧ Void Strike &8» &#FFB800+{dmg} DMG"
-  rift-ward-proc: "&#38D399✦ Rift Ward activated!"
-  gilded-greed-proc: "&#FFB800✦ Gilded Greed surge!"
+  cooldown: "&#FF6B35⏳ &7{ability} &#A0A0B0recharging: &#FFB800{time}s"
+  no-permission: "&#FF1E42✘ You do not have permission to do that."
+  disabled-world: "&#FF1E42✘ Custom gear abilities are disabled in this world."
+  reloaded: "&#38D399✔ CrimsonGear config & items reloaded!"
+  given: "&#38D399✔ Gave &#FFB800{amount}x {item} &#38D399to &#FFFFFF{player}&7."
+  attached: "&#38D399✔ Attached &#FFB800{ability} &#38D399to your held item."
+  player-not-found: "&#FF1E42✘ Player not found or offline."
+  item-not-found: "&#FF1E42✘ Preset item not found. Use &#FFB800/cg list&7."
+  ability-not-found: "&#FF1E42✘ Unknown ability. Use &#FFB800/cg list&7."
+  hold-item: "&#FF1E42✘ Hold an item in your main hand first."
+  blood-leech-proc: "&#FF1E42&l✦ ʙʟᴏᴏᴅ ʟᴇᴇᴄʜ &8» &#38D399+{hearts}❤"
+  ember-dash-proc: "&#FF6B35&l✦ ᴇᴍʙᴇʀ ᴅᴀꜱʜ &8» &7Whoosh!"
+  void-strike-proc: "&#FF1E42&l✧ ᴠᴏɪᴅ ꜱᴛʀɪᴋᴇ &8» &#FFB800+{dmg} ᴅᴍɢ"
+  rift-ward-proc: "&#38D399&l✦ ʀɪꜰᴛ ᴡᴀʀᴅ &8» &7ꜱʜɪᴇʟᴅ ᴀᴄᴛɪᴠᴀᴛᴇᴅ!"
+  gilded-greed-proc: "&#FFB800&l✦ ɢɪʟᴅᴇᴅ ɢʀᴇᴇᴅ &8» &7ꜱᴘᴇᴇᴅ + ʜᴀꜱᴛᴇ!"
