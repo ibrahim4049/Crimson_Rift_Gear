@@ -1,6 +1,7 @@
-# ✦ CrimsonGear Presets (Lucky Crate & Black Market Exclusive) ✦
+# ✦ CrimsonGear Presets v1.2 (10 Items | Upgraded Lore + Real Star Ratings) ✦
+# Drop-in upgrade — compatible with your live CrimsonGear JAR! Use /cg reload after saving.
 # Use in CrazyCrates (Lucky.yml) or DeluxeMenus (blackmarket.yml):
-#   - "crimsongear give %player% crimson_fang 1"
+#   - "crimsongear give %player% <item_id> 1"
 
 items:
   crimson_fang:
@@ -16,11 +17,13 @@ items:
       FIRE_ASPECT: 2
     lore:
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
-      - "&#FF1E42&lMYTHIC &8| &7Lucky Crate Exclusive"
+      - "&7Rating: &#FFB800★★★★★ &8(5.0/5)"
+      - "&7Tier: &#FF1E42&lMYTHIC &8| &7Weapon"
+      - "&7Source: &fLucky Crate Exclusive"
       - ""
       - "&#FF1E42✦ Passive: &fBlood Leech"
-      - "&745% chance on hit to restore"
-      - "&#38D399+1.0❤ &7health &8(4s CD)"
+      - "&7Chance: &#FFB80040% &8• &7Cooldown: &#FF6B355s"
+      - "&7Effect: &#38D399+1.25❤ Heal &7on melee hit"
       - ""
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
 
@@ -37,11 +40,13 @@ items:
       SWEEPING_EDGE: 3
     lore:
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
-      - "&#FF6B35&lEPIC &8| &7Black Market Relic"
+      - "&7Rating: &#FFB800★★★★&#A0A0B0☆ &8(4.0/5)"
+      - "&7Tier: &#FF6B35&lEPIC &8| &7Weapon"
+      - "&7Source: &fBlack Market Relic"
       - ""
       - "&#FF6B35✦ Active: &fEmber Dash"
-      - "&7Right-click to lunge forward"
-      - "&7in flames &8(5s CD)"
+      - "&7Trigger: &#FFB800Right-Click &8• &7Cooldown: &#FF6B356s"
+      - "&7Effect: &fLunge forward in flames"
       - ""
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
 
@@ -58,11 +63,13 @@ items:
       UNBREAKING: 3
     lore:
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
-      - "&#FF1E42&lMYTHIC &8| &7Black Market Apex"
+      - "&7Rating: &#FFB800★★★★★ &8(5.0/5)"
+      - "&7Tier: &#FF1E42&lMYTHIC &8| &7Heavy Weapon"
+      - "&7Source: &fBlack Market Apex"
       - ""
       - "&#FF1E42✧ Passive: &fVoid Strike"
-      - "&735% chance on hit to deal"
-      - "&#FFB800+4.0 &7burst damage &8(6s CD)"
+      - "&7Chance: &#FFB80035% &8• &7Cooldown: &#FF6B357s"
+      - "&7Effect: &#FFB800+4.5 Burst DMG &7on hit"
       - ""
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
 
@@ -79,11 +86,13 @@ items:
       THORNS: 2
     lore:
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
-      - "&#38D399&lEPIC &8| &7Lucky Crate Armor"
+      - "&7Rating: &#FFB800★★★★&#A0A0B0☆ &8(4.2/5)"
+      - "&7Tier: &#38D399&lEPIC &8| &7Chestplate"
+      - "&7Source: &fLucky Crate Armor"
       - ""
       - "&#38D399✦ Passive: &fRift Ward"
-      - "&730% chance when struck to gain"
-      - "&fAbsorption & Resistance &8(12s CD)"
+      - "&7Chance: &#FFB80032% &8• &7Cooldown: &#FF6B3514s"
+      - "&7Effect: &fAbsorption 5s & Resistance 3s"
       - ""
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
 
@@ -100,10 +109,129 @@ items:
       UNBREAKING: 3
     lore:
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
-      - "&#FFB800&lRARE &8| &7Lucky Crate Tool"
+      - "&7Rating: &#FFB800★★★&#A0A0B0☆☆ &8(3.5/5)"
+      - "&7Tier: &#FFB800&lRARE &8| &7Tool"
+      - "&7Source: &fLucky Crate Tool"
       - ""
       - "&#FFB800✦ Passive: &fGilded Greed"
-      - "&740% chance on kill for a"
-      - "&fSpeed & Haste &7surge &8(8s CD)"
+      - "&7Chance: &#FFB80045% &8• &7Cooldown: &#FF6B358s"
+      - "&7Effect: &fSpeed & Haste (6s) &7on kill"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  blood_scythe:
+    material: NETHERITE_HOE
+    name: "&#FF1E42&l✦ ʙʟᴏᴏᴅ ꜱᴄʏᴛʜᴇ ✦"
+    tier: "MYTHIC"
+    ability: "blood_leech"
+    soul-counter: true
+    unbreakable: true
+    enchants:
+      SHARPNESS: 5
+      UNBREAKING: 3
+      KNOCKBACK: 1
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&7Rating: &#FFB800★★★★★ &8(4.9/5)"
+      - "&7Tier: &#FF1E42&lMYTHIC &8| &7LifeStealZ Relic"
+      - "&7Source: &fEvent / Black Market"
+      - ""
+      - "&#FF1E42✦ Passive: &fBlood Leech"
+      - "&7Chance: &#FFB80040% &8• &7Cooldown: &#FF6B355s"
+      - "&7Effect: &#38D399+1.25❤ Siphon &7on melee hit"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  crimson_cleaver:
+    material: DIAMOND_AXE
+    name: "&#FF6B35&l✦ ᴄʀɪᴍꜱᴏɴ ᴄʟᴇᴀᴠᴇʀ ✦"
+    tier: "EPIC"
+    ability: "void_strike"
+    soul-counter: true
+    unbreakable: false
+    enchants:
+      SHARPNESS: 4
+      SMITE: 5
+      UNBREAKING: 3
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&7Rating: &#FFB800★★★★&#A0A0B0☆ &8(4.1/5)"
+      - "&7Tier: &#FF6B35&lEPIC &8| &7PvP Arena Axe"
+      - "&7Source: &fArena Reward"
+      - ""
+      - "&#FF6B35✧ Passive: &fVoid Strike"
+      - "&7Chance: &#FFB80035% &8• &7Cooldown: &#FF6B357s"
+      - "&7Effect: &#FFB800+4.5 Burst DMG &7on hit"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  ember_chestplate:
+    material: NETHERITE_CHESTPLATE
+    name: "&#FF6B35&l✧ ᴇᴍʙᴇʀ ᴘʟᴀᴛᴇ ✧"
+    tier: "EPIC"
+    ability: "rift_ward"
+    soul-counter: false
+    unbreakable: true
+    enchants:
+      FIRE_PROTECTION: 4
+      PROTECTION: 4
+      UNBREAKING: 3
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&7Rating: &#FFB800★★★★&#A0A0B0☆ &8(4.3/5)"
+      - "&7Tier: &#FF6B35&lEPIC &8| &7Chestplate"
+      - "&7Source: &fNether Forged Armor"
+      - ""
+      - "&#38D399✦ Passive: &fRift Ward"
+      - "&7Chance: &#FFB80032% &8• &7Cooldown: &#FF6B3514s"
+      - "&7Effect: &fAbsorption 5s & Resistance 3s"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  void_boots:
+    material: NETHERITE_BOOTS
+    name: "&#A0A0B0&l✦ ᴠᴏɪᴅ ꜱᴛʀɪᴅᴇʀꜱ ✦"
+    tier: "RARE"
+    ability: "rift_ward"
+    soul-counter: false
+    unbreakable: true
+    enchants:
+      PROTECTION: 4
+      FEATHER_FALLING: 4
+      DEPTH_STRIDER: 3
+      UNBREAKING: 3
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&7Rating: &#FFB800★★★&#A0A0B0☆☆ &8(3.4/5)"
+      - "&7Tier: &#A0A0B0&lRARE &8| &7Boots"
+      - "&7Source: &fBlack Market Boots"
+      - ""
+      - "&#38D399✦ Passive: &fRift Ward"
+      - "&7Chance: &#FFB80032% &8• &7Cooldown: &#FF6B3514s"
+      - "&7Effect: &fShield + Feather Falling IV"
+      - ""
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+
+  rift_helm:
+    material: NETHERITE_HELMET
+    name: "&#FFB800&l✦ ᴄʀᴏᴡɴ ᴏꜰ ᴛʜᴇ ʀɪꜰᴛ ✦"
+    tier: "LEGENDARY"
+    ability: "rift_ward"
+    soul-counter: false
+    unbreakable: true
+    enchants:
+      PROTECTION: 4
+      RESPIRATION: 3
+      AQUA_AFFINITY: 1
+      UNBREAKING: 3
+    lore:
+      - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+      - "&7Rating: &#FFB800★★★★&#FF6B35★ &8(4.7/5)"
+      - "&7Tier: &#FFB800&lLEGENDARY &8| &7Helmet"
+      - "&7Source: &fApex Relic"
+      - ""
+      - "&#38D399✦ Passive: &fRift Ward"
+      - "&7Chance: &#FFB80032% &8• &7Cooldown: &#FF6B3514s"
+      - "&7Effect: &fGolden shield when struck"
       - ""
       - "&8▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
